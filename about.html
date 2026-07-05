@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👾 О создателях — Приключения Пупсяуша</title>
+    <meta name="description" content="О создателе пиксельной игры Приключения Пупсяуша. Технологии: Godot, GDScript, Aseprite.">
+    <meta name="theme-color" content="#0a0f1e">
+    <meta property="og:title" content="👾 О создателях — Приключения Пупсяуша">
+    <meta property="og:description" content="О создателе пиксельной игры про корги. Godot, GDScript, Aseprite.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="fade-in">
+    <div class="moon">🌙</div>
+    <div class="stars" id="stars-container"></div>
+    <div class="bone-counter" id="bone-counter">
+        <span class="bone-icon">🦴</span>
+        <span class="bone-count" id="bone-count">0</span>
+        <button class="bone-reset" id="bone-reset" title="Сбросить счётчик">✕</button>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" title="Сменить тему">☀️</button>
+
+    <header class="main-header pixel-border">
+        <h1 class="game-title">🌙 ПРИКЛЮЧЕНИЯ ПУПСЯУША!</h1>
+        <button class="burger" id="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+            <ul>
+                <li><a href="index.html" class="nav-link">ОБ ИГРЕ</a></li>
+                <li><a href="devlog.html" class="nav-link">ДНЕВНИК</a></li>
+                <li><a href="about.html" class="nav-link active">СОЗДАТЕЛИ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-page pixel-border">
+            <h2>👾 О СОЗДАТЕЛЯХ</h2>
+            <div class="creator-avatar">
+                <img src="images/Создатели.jpeg" alt="Создатели" class="creator-img">
+            </div>
+            <p>Привет! Мы — небольшая команда разработчиков, состоящая из меня и моей дочери.</p>
+            <p>У моей дочки есть любимая игрушка — плюшевая собачка корги по кличке Пупсяушек. Именно она стала нашим главным источником вдохновения и талисманом проекта. Когда мы думаем о том, какой должна быть наша игра, мы всегда представляем улыбку на лице ребенка, который будет в неё играть.</p>
+            <p>Мы решили создать игру для самых маленьких игроков — тех, кто только начинает знакомиться с виртуальными мирами. Наша цель — сделать добрую, безопасную и увлекательную игру, которая подарит радость и положительные эмоции.</p>
+            <p>Каждый пиксель в нашей игре нарисован с любовью и заботой. Каждая строчка кода в Godot написана ночами под тёплым светом лампы, когда весь дом спит, а мы вдвоём обсуждаем новые идеи и мечтаем о том, как дети будут улыбаться, играя в наш проект.</p>
+            <p>Это не просто работа — это наше общее приключение, которое мы хотим разделить с вами и вашими детьми.</p>
+
+            <h3>🛠️ Технологии</h3>
+            <ul class="tech-list">
+                <li>🎮 Движок: Godot 4.6.3</li>
+                <li>🎨 Графика: пиксель-арт (Aseprite)</li>
+                <li>🎵 Музыка: Bosca Ceoil / FL Studio</li>
+                <li>📝 Код: GDScript</li>
+            </ul>
+
+            <div class="thanks">
+                <p>✨ Спасибо всем, кто следит за разработкой! Ваша поддержка — лучшие косточки для Пупсяуша.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer pixel-border">
+        <p>© 2026 Разработка игры. Сделано с ❤️ и 🦴косточками</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

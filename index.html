@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌙 Приключения Пупсяуша! — Об игре</title>
+    <meta name="description" content="Приключения Пупсяуша — пиксельная игра про маленького корги. 3 уровня, 3 босса, волшебная ночь в квартире.">
+    <meta name="theme-color" content="#0a0f1e">
+    <meta property="og:title" content="🌙 Приключения Пупсяуша!">
+    <meta property="og:description" content="Пиксельная игра про маленького корги. 3 уровня, 3 босса, волшебная ночь в квартире.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="fade-in">
+    <!-- Луна и звёзды -->
+    <div class="moon" title="Луна">🌙</div>
+    <div class="stars" id="stars-container"></div>
+
+    <!-- Счётчик косточек -->
+    <div class="bone-counter" id="bone-counter">
+        <span class="bone-icon">🦴</span>
+        <span class="bone-count" id="bone-count">0</span>
+        <button class="bone-reset" id="bone-reset" title="Сбросить счётчик">✕</button>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" title="Сменить тему">☀️</button>
+
+    <!-- Шапка с новым меню -->
+    <header class="main-header pixel-border">
+        <h1 class="game-title">🌙 ПРИКЛЮЧЕНИЯ ПУПСЯУША!</h1>
+        <button class="burger" id="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+            <ul>
+                <li><a href="index.html" class="nav-link active">ОБ ИГРЕ</a></li>
+                <li><a href="devlog.html" class="nav-link">ДНЕВНИК</a></li>
+                <li><a href="about.html" class="nav-link">СОЗДАТЕЛИ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Блок «Об игре» (бывший приветственный) -->
+        <section class="about-game pixel-border">
+            <h2>🐶 ОБ ИГРЕ</h2>
+            <p>🌙 Однажды ночью, пока ребёнок спит, игрушки оживают! Но что-то пошло не так — злая магия одиночества превратила всех игрушек в сердитых и грустных.</p>
+            <p>Главный герой — плюшевый корги Пупсяушек отправляется в путешествие по квартире, чтобы спасти своих друзей. Вместе с мудрым Китёнком-наставником он проходит через зал, ванную комнату и кухню, встречая на своём пути Медвежонка, Осьминога Бульку-Нульку и загадочную куклу Дракулауру.</p>
+            <p>🐶 <strong>Особенность игры:</strong> Здесь нет насилия! Враги не уничтожаются — они становятся добрыми после дружеского прыжка или поцелуя. Каждый уровень учит малышей эмпатии, дружбе и тому, что даже самые сердитые существа просто нуждаются во внимании и любви.</p>
+            <p>⏱️ <strong>Продолжительность:</strong> ~20-25 минут увлекательного геймплея на трёх волшебных уровнях.</p>
+            <div class="levels">
+                <div class="level">Уровень 1: ЗАЛ (Босс: 🧸 Медвежонок)</div>
+                <div class="level">Уровень 2: ВАННАЯ (Босс: 🐙 Осьминог Булька-Нулька)</div>
+                <div class="level">Уровень 3: КУХНЯ (Босс: 🧙‍♀️ Дракулаура)</div>
+            </div>
+        </section>
+
+        <!-- Последняя новость (оставлена для интереса) -->
+        <section class="news pixel-border">
+            <h2>📰 Последняя новость</h2>
+            <div id="latest-news">
+                <div class="screenshot-placeholder pixel-border">
+                    <span>Загрузка...</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer pixel-border">
+        <p>© 2026 Разработка игры. Сделано с ❤️ и 🦴косточками</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
