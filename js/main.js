@@ -141,7 +141,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 <h3>${LATEST_NEWS.date} — ${LATEST_NEWS.title}</h3>
                 <p>${LATEST_NEWS.text}</p>
                 <div class="screenshot pixel-border">
-                    <img src="${LATEST_NEWS.image}" alt="${LATEST_NEWS.alt}">
+                    ${LATEST_NEWS.video
+                        ? `<video controls preload="metadata" playsinline width="100%">
+                        <source src="${LATEST_NEWS.video}" type="video/mp4">
+                        ${LATEST_NEWS.alt}
+                    </video>`
+                    : `<img src="${LATEST_NEWS.image}" alt="${LATEST_NEWS.alt}">`
+                    }
                 </div>
             </article>
         `;
