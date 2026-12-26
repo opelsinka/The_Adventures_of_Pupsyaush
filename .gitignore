@@ -1,0 +1,27 @@
+# Мусор операционных систем
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Настройки редактора (создаются по мере необходимости)
+.vscode/
+.idea/
+*.code-workspace
+
+# Зависимости и сборка (на случай появления npm)
+node_modules/
+dist/
+.cache/
+
+# Локальные секреты
+.env
+.env.local
