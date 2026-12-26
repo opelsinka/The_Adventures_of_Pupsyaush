@@ -2,6 +2,6 @@ const LATEST_NEWS = {
     date: '26 декабря 2026',
     title: 'Game Over',
     text: 'Добавлена сцена проигрыша Пупсяуша, кнопка выхода в главное меню в первом уровне и исправлены мелкие баги.',
-    video: 'images/Game_Over.png',
+    image: 'images/Game_Over.png',
     alt: 'Сцена проигрыша Пупсяуша'
 };
